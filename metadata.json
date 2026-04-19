@@ -1,0 +1,7 @@
+{
+  "uuid": "floating-timer@marajul",
+  "name": "Floating Timer",
+  "description": "Movable floating countdown timer for GNOME Shell",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48"]
+}

@@ -1,0 +1,89 @@
+.floating-timer-shell {
+    padding: 12px;
+    spacing: 10px;
+    min-width: 260px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color: rgba(18, 20, 28, 0.92);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+}
+
+.floating-timer-header {
+    spacing: 8px;
+}
+
+.floating-timer-drag {
+    padding: 6px 8px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.floating-timer-drag:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.floating-timer-title {
+    font-size: 11pt;
+    color: rgba(240, 244, 255, 0.95);
+}
+
+.floating-timer-time {
+    font-size: 34pt;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.98);
+}
+
+.floating-timer-controls {
+    spacing: 8px;
+}
+
+.floating-timer-input-row {
+    spacing: 8px;
+}
+
+.floating-timer-entry-inline {
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(242, 245, 255, 0.95);
+}
+
+.floating-timer-button {
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(242, 245, 255, 0.95);
+}
+
+.floating-timer-button:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.floating-timer-button:active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.floating-timer-button-small {
+    font-size: 10.5pt;
+}
+
+.floating-timer-dialog-title {
+    font-size: 13pt;
+    font-weight: 700;
+}
+
+.floating-timer-dialog-subtitle {
+    margin-bottom: 6px;
+    color: rgba(240, 240, 240, 0.78);
+}
+
+.floating-timer-entry {
+    margin-top: 2px;
+    margin-bottom: 6px;
+}
+
+.floating-timer-error {
+    color: #f87575;
+}
